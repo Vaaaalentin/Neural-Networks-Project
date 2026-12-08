@@ -226,3 +226,6 @@ __marimo__/
 *.keras
 *.h5
 models/
+
+# macOS folder icons
+Icon?
