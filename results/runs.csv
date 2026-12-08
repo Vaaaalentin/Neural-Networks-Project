@@ -2,3 +2,5 @@ model,date,params,epochs_trained,best_epoch,train_acc,val_acc,val_loss,test_acc,
 tl_mobilenetv2_frozen,2026-11-23 17:39,2428362,10,10,0.9755,1.0,0.0102,1.0,0.0041,1.0,10,0.001,3,32,MobileNetV2 frozen,0.5,128,True,True,True
 tl_mobilenetv2_frozen,2026-11-23 17:42,2428362,10,10,0.9755,1.0,0.0102,1.0,0.0041,1.0,10,0.001,3,32,MobileNetV2 frozen,0.5,128,True,True,True
 tl_mobilenetv2_finetuned,2026-11-23 17:45,2428362,5,1,0.9176,0.98,0.0281,1.0,0.0102,1.0,10,1e-05,4,32,MobileNetV2 last 30 layers,0.5,128,True,True,True
+tl_mobilenetv2_frozen,2026-12-08 14:06,2428362,10,7,0.9898,1.0,0.0186,1.0,0.0154,1.0,10,0.001,3,32,MobileNetV2 frozen,0.2,128,True,True,True
+tl_mobilenetv2_finetuned,2026-12-08 14:14,2428362,10,6,0.9932,1.0,0.0055,1.0,0.005,1.0,10,1e-05,4,32,MobileNetV2 last 30 layers,0.2,128,True,True,True
